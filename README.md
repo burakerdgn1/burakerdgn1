@@ -5,7 +5,7 @@
 ### Hi, I'm Burak. I build agentic AI systems and work on keeping them safe.
 
 My main focus is **agentic AI**: agent orchestration, MCP servers, tool calling, RAG and LLM integration.
-The part I care about most is **AI agent security**. Since October 2026 I've been building a security layer for agents: mandates that define what an agent may do, policies and guardrails checked on every tool call, human approval for risky actions, and audit trails that show what an agent did and why.
+The part I care about most is **AI agent security**. Since October 2026 I've been working on AI agent security: guardrails that limit what an agent can do, checks on every tool call, human approval for risky actions, and audit trails that show what an agent did and why.
 
 From February to September 2026 I worked on an **agentic operating system**, a platform where AI agents plan tasks, call tools, automate the browser and run code in sandboxes.
 
@@ -25,7 +25,7 @@ open_to:    freelance projects and full-time roles
 ```
 
 <p align="center">
-  <img src="./sim.svg" width="846" alt="Simulation: an AI agent's tool calls pass a policy gate. Safe calls are allowed, destructive ones denied, risky ones wait for human approval, and every decision is logged.">
+  <img src="./sim.svg" width="846" alt="Simulation: an AI agent's tool calls pass a guardrail. Safe calls are allowed, destructive ones denied, risky ones wait for human approval, and every decision is logged.">
 </p>
 
 <p align="center">
